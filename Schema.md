@@ -1,13 +1,16 @@
 # Database Schema
 
 users
-| Column name     | data type | details                   |
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| usename         | string    | not null, indexed, unique |
-| name            | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
+| `id`            | integer   | not null, primary key     |
+| email           | string    | not null, indexed, unique |
+| name            | string    | not null                  |
+| title           | string    |                           |
+| company         | string    |                           |
+| status          | string    |                           |
 | session_token   | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
