@@ -17,12 +17,38 @@
 
 
 
-### projects
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `title`       | string    | not null, indexed     |
-| `members_id`  | integer   | not null              |
-| `event_id`    | integer   | not null              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+### todo_lists
+| column name | data type | details                                |
+|-------------|-----------|----------------------------------------|
+| `id`          | integer   | not null, primary key                  |
+| `title`       | string    | not null, indexed                      |
+| `body`        | string    |                                        |
+| `creator_id`     | integer   | not null, foreign key                  |
+| `due_date`    | date      |                                        |
+| `scope_id`    | integer   | not null, indexed, unique, foreign key |
+| `created_at` | datetime  | not null                               |
+| `updated_at`  | datetime  | no null                                |
+* `creator_id` references `users`
+* `scope_id` references `scopes`
+* index on `:title`
+* index on `:scope_id, unique: true`
+
+
+### todos
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `title`         | string    | not null                       |
+| `list_id`       | integer   | not null, indexed, foreign key |
+| `creator_id`    | integer   | not null, foreign key          |
+| `owner_id`      | integer   | foreign key                    |
+| `subscriber_id` | integer   | foreign key                    |
+| `due_date`      | date      |                                |
+| `notes`         | string    |                                |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+* `list_id` references 'todo_lists'
+* `creator_id` references 'users'
+* `owner_id` references 'users'
+* `subscriber_id` references 'users'
+* indexed on `list_id, unique: true`
