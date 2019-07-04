@@ -24,10 +24,10 @@
 * `PATCH /api/scopes/:scope_id/todo_lists/:id` - edits a todo list for the scope
 * `DELETE /api/scopes/:scope_id/todo_lists/:id` - deletes a todo list for the scope
 * ### `todos`
-* `GET /api/scopes/:scope_id/todo_lists/:todo_list_id/todos` - returns all the todo lists for the scope
-* `POST /api/scopes/:scope_id/todo_lists/:todo_list_id/todos` - creates a new todo list for the scope
-* `PATCH /api/scopes/:scope_id/todo_lists/:todo_list_id/todos/:id` - edits a todo list for the scope
-* `DELETE /api/scopes/:scope_id/todo_lists/:todo_list_id/todos/:id` - deletes a todo list for the scope
+* `GET /api/scopes/:scope_id/todo_lists/:todo_list_id/todos` - returns all the todos within the list
+* `POST /api/scopes/:scope_id/todo_lists/:todo_list_id/todos` - creates a new todo within the list
+* `PATCH /api/scopes/:scope_id/todo_lists/:todo_list_id/todos/:id` - edits a todo within the list
+* `DELETE /api/scopes/:scope_id/todo_lists/:todo_list_id/todos/:id` - deletes a todo within the list
 * ### `messages`
 * `GET /api/scopes/:scope_id/messages` - returns all the messages for the scope
 * `POST /api/scopes/:scope_id/messages` - creates a new message for the scope
