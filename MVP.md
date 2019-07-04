@@ -5,11 +5,11 @@ Mycamp, a Basecamp clone, is a project management application that allows users 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (managing schedules, creating projects, etc.)
 
-## 2. To-do Lists (07/08/2019, 1 day)
+## 2. To-do Lists (07/05/2019, 1 day)
 * Users within company, team, project share to-do list
 * Users can create and manage todos in teams they are in 
 
-## 3. Message Board(07/05/2019, 1 day)
+## 3. Message Board(07/08/2019, 1 day)
 * Users within the same scope(company, team, project) can post messages
 * All users within the scope can see the posted messages
 
