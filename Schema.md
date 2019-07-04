@@ -78,7 +78,7 @@
 * `scope_id` references `scopes`
 * `creator_id` references `users`
 * `subscriber_id` references `users`
-* indexed on `creator_id, unique: true`
+* indexed on `scope_id, unique: true`
 
 ### events
 | column name   | data type | details               |
